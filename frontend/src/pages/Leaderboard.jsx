@@ -8,7 +8,7 @@ export default function Leaderboard() {
 
   useEffect(() => {
     const fetchScores = async () => {
-      const res = await axios.get('http://localhost:3001/api/scores')
+      const res = await axios.get('https://trivia-tracker-backend.onrender.com/api/scores')
       setScores(res.data)
     }
     fetchScores()

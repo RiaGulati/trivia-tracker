@@ -54,7 +54,7 @@ export default function Quiz() {
         ]))
         setSelected(null)
       } else {
-        await axios.post('http://localhost:3001/api/scores', {
+        await axios.post('https://trivia-tracker-backend.onrender.com/api/scores', {
           name: state.name,
           score: newScore,
           category: state.category,
